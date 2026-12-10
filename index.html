@@ -4,15 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>MICKY PICKS | Pronósticos Deportivos</title>
-  <meta name="description" content="Únete a MICKY PICKS y recibe análisis, estadísticas y pronósticos deportivos.">
+  <title>PICKS DEPORTIVOS | Análisis y Pronósticos</title>
 
+  <meta name="description" content="Análisis estadístico, pronósticos deportivos y picks de fútbol y otros deportes. Únete gratis a nuestra comunidad de Telegram.">
+
+  <!-- DOMINIO Y FACEBOOK -->
   <meta name="facebook-domain-verification" content="84e0939ty9mbkh12d5jeh98zwo0gsu">
 
-  <meta property="og:title" content="MICKY PICKS | Pronósticos Deportivos">
-  <meta property="og:description" content="Análisis deportivo y pronósticos. Únete gratis a nuestro canal de Telegram.">
+  <meta property="og:title" content="PICKS DEPORTIVOS | Análisis Deportivo">
+  <meta property="og:description" content="Estadísticas, análisis y pronósticos deportivos. Únete gratis a Telegram.">
   <meta property="og:url" content="https://trebolgol.vip/">
   <meta property="og:type" content="website">
+
+  <meta name="theme-color" content="#080d16">
 
   <style>
     * {
@@ -23,7 +27,7 @@
 
     body {
       font-family: Arial, Helvetica, sans-serif;
-      background: #080510;
+      background: #080d16;
       color: #ffffff;
       min-height: 100vh;
       overflow-x: hidden;
@@ -33,154 +37,263 @@
       content: "";
       position: fixed;
       inset: 0;
+      pointer-events: none;
       background:
-        radial-gradient(circle at 50% 15%, rgba(155, 38, 255, 0.23), transparent 35%),
-        radial-gradient(circle at 10% 80%, rgba(85, 30, 180, 0.13), transparent 35%);
+        radial-gradient(circle at 50% 0%, rgba(0, 153, 255, 0.17), transparent 40%),
+        radial-gradient(circle at 0% 70%, rgba(0, 255, 153, 0.07), transparent 35%);
       z-index: -1;
     }
 
     .container {
       width: 100%;
-      max-width: 520px;
+      max-width: 500px;
       margin: auto;
       padding: 30px 20px 40px;
       text-align: center;
     }
 
-    /* LOGO ORIGINAL */
-    .logo {
-      width: 155px;
-      height: 155px;
-      margin: 10px auto 25px;
-      border-radius: 50%;
-      overflow: hidden;
-      border: 3px solid #bd5cff;
-      box-shadow:
-        0 0 15px #a735ff,
-        0 0 35px rgba(163, 53, 255, 0.65);
-      background: #170725;
+    /* ENCABEZADO */
+
+    .top-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #a5b7cc;
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      margin-bottom: 28px;
     }
 
-    .logo img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: #00f5a0;
+      border-radius: 50%;
+      box-shadow: 0 0 12px #00f5a0;
+    }
+
+    /* LOGO NUEVO */
+
+    .logo {
+      width: 125px;
+      height: 125px;
+      margin: 0 auto 24px;
+      border-radius: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(145deg, #102b45, #091522);
+      border: 1px solid rgba(0, 195, 255, 0.6);
+      box-shadow:
+        0 0 25px rgba(0, 162, 255, 0.2),
+        inset 0 0 20px rgba(0, 162, 255, 0.1);
+    }
+
+    .logo svg {
+      width: 76px;
+      height: 76px;
+      filter: drop-shadow(0 0 10px rgba(0, 220, 255, 0.4));
     }
 
     h1 {
-      font-size: 34px;
+      font-size: 35px;
       font-weight: 900;
       letter-spacing: 2px;
       margin-bottom: 12px;
       color: #ffffff;
-      text-shadow: 0 0 18px rgba(186, 85, 255, 0.8);
+    }
+
+    h1 span {
+      color: #00c8ff;
     }
 
     .subtitle {
-      color: #d4b5ef;
-      font-size: 16px;
-      line-height: 1.6;
-      margin-bottom: 20px;
+      color: #a9b9cc;
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 22px;
     }
 
     .tag {
       display: inline-block;
-      padding: 9px 20px;
-      border: 1px solid #a83cff;
+      padding: 9px 17px;
+      border: 1px solid rgba(0, 200, 255, 0.5);
       border-radius: 30px;
-      color: #e0baff;
-      font-size: 12px;
+      color: #00d5ff;
+      font-size: 11px;
       font-weight: bold;
       letter-spacing: 2px;
-      margin-bottom: 25px;
-      box-shadow: 0 0 12px rgba(168, 60, 255, 0.3);
-    }
-
-    /* BOTONES TELEGRAM */
-    .cta {
-      display: block;
-      width: 100%;
-      padding: 19px 15px;
-      border-radius: 15px;
-      background: linear-gradient(90deg, #7d20d6, #bd48ff);
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 17px;
-      font-weight: 900;
-      letter-spacing: 0.5px;
-      box-shadow: 0 0 20px rgba(172, 62, 255, 0.5);
-      transition: 0.2s;
-      margin-top: 20px;
-    }
-
-    .cta:hover {
-      transform: scale(1.02);
-      box-shadow: 0 0 30px rgba(190, 91, 255, 0.8);
-    }
-
-    .note {
-      color: #bda6d1;
-      font-size: 13px;
-      line-height: 1.5;
-      margin-top: 13px;
       margin-bottom: 22px;
+      background: rgba(0, 180, 255, 0.06);
     }
 
-    /* PRESENTACIÓN */
+    /* TARJETA PRINCIPAL */
+
     .hero {
-      border: 1px solid rgba(181, 93, 255, 0.5);
+      background: linear-gradient(145deg, #10243a, #0a1421);
+      border: 1px solid rgba(0, 183, 255, 0.22);
       border-radius: 22px;
-      padding: 30px 20px;
-      background: linear-gradient(145deg, rgba(45, 17, 72, 0.9), rgba(13, 7, 22, 0.95));
-      box-shadow: 0 0 25px rgba(146, 48, 255, 0.17);
-      margin-top: 20px;
-      margin-bottom: 25px;
+      padding: 27px 20px;
+      margin: 25px 0;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
     }
 
     .hero h2 {
-      color: #d9a6ff;
-      font-size: 22px;
-      margin-bottom: 15px;
+      font-size: 21px;
+      color: #ffffff;
+      margin-bottom: 13px;
     }
 
     .hero p {
-      color: #e6d9f2;
-      font-size: 15px;
+      color: #aebfd1;
+      font-size: 14px;
       line-height: 1.8;
     }
 
+    /* ESTADÍSTICAS */
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 24px 0;
+    }
+
+    .stat {
+      background: rgba(16, 34, 52, 0.85);
+      border: 1px solid rgba(0, 180, 255, 0.2);
+      border-radius: 14px;
+      padding: 17px 5px;
+    }
+
+    .stat-icon {
+      font-size: 21px;
+      margin-bottom: 9px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 12px;
+      color: #ffffff;
+      margin-bottom: 5px;
+    }
+
+    .stat small {
+      font-size: 10px;
+      color: #91a9bf;
+    }
+
+    /* BOTÓN TELEGRAM */
+
+    .cta {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      padding: 19px 15px;
+      border-radius: 13px;
+      background: linear-gradient(90deg, #007fca, #00c8ff);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      box-shadow: 0 0 22px rgba(0, 174, 255, 0.28);
+      transition: all 0.3s ease;
+      margin-top: 20px;
+      animation: pulse 2.5s infinite;
+    }
+
+    .cta:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 30px rgba(0, 200, 255, 0.55);
+    }
+
+    .cta-arrow {
+      font-size: 20px;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        box-shadow: 0 0 15px rgba(0, 174, 255, 0.25);
+      }
+
+      50% {
+        box-shadow: 0 0 27px rgba(0, 200, 255, 0.5);
+      }
+    }
+
+    .note {
+      color: #8298ad;
+      font-size: 12px;
+      margin-top: 13px;
+      line-height: 1.6;
+    }
+
     /* BENEFICIOS */
-    .benefits {
+
+    .section-title {
+      font-size: 17px;
+      font-weight: 900;
+      letter-spacing: 1px;
       text-align: left;
-      margin: 25px 0;
+      margin: 30px 0 17px;
+      color: #ffffff;
+    }
+
+    .section-title span {
+      color: #00c8ff;
+    }
+
+    .benefits {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 25px;
     }
 
     .benefit {
       display: flex;
       align-items: center;
       gap: 13px;
-      padding: 17px 15px;
-      margin-bottom: 12px;
-      background: rgba(35, 17, 51, 0.75);
-      border: 1px solid rgba(166, 82, 235, 0.3);
-      border-radius: 15px;
-      color: #f0e6fa;
-      font-size: 14px;
+      text-align: left;
+      padding: 16px;
+      border-radius: 13px;
+      background: #101c2a;
+      border: 1px solid rgba(125, 171, 205, 0.13);
+      color: #dce8f3;
+      font-size: 13px;
       line-height: 1.5;
     }
 
     .check {
-      color: #d18aff;
-      font-size: 23px;
+      min-width: 28px;
+      height: 28px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 8px;
+      background: rgba(0, 213, 160, 0.12);
+      color: #00efa5;
+      font-size: 17px;
       font-weight: bold;
     }
 
+    /* PIE DE PÁGINA */
+
     .footer {
-      margin-top: 30px;
-      color: #8f7b9e;
-      font-size: 12px;
-      line-height: 1.8;
+      margin-top: 32px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(130, 160, 190, 0.12);
+      color: #63778b;
+      font-size: 11px;
+      line-height: 1.9;
+    }
+
+    .footer strong {
+      color: #9aafc3;
     }
 
     @media (max-width: 380px) {
@@ -192,10 +305,23 @@
         padding-left: 15px;
         padding-right: 15px;
       }
+
+      .stat strong {
+        font-size: 11px;
+      }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cta {
+        animation: none;
+        transition: none;
+      }
+    }
+
   </style>
 
-  <!-- META PIXEL -->
+  <!-- META PIXEL ORIGINAL -->
+
   <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -218,6 +344,7 @@
     <img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=774273248554104&ev=PageView&noscript=1"/>
   </noscript>
+
   <!-- FIN META PIXEL -->
 
 </head>
@@ -226,25 +353,46 @@
 
   <main class="container">
 
-    <!-- LOGO ORIGINAL MICKY PICKS -->
-    <div class="logo">
-      <img
-        src="https://i.imgur.com/a5uu7oG.png"
-        alt="Logo oficial MICKY PICKS"
-        referrerpolicy="no-referrer"
-      >
+    <div class="top-label">
+      <span class="status-dot"></span>
+      ANÁLISIS DEPORTIVO
     </div>
 
-    <div class="tag">ANÁLISIS DEPORTIVO</div>
+    <!-- LOGO NUEVO SIN IMAGEN EXTERNA -->
 
-    <h1>MICKY PICKS</h1>
+    <div class="logo">
+
+      <svg viewBox="0 0 100 100" fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+
+        <path d="M18 76 L32 27 L50 51 L68 27 L82 76"
+          stroke="#00D5FF"
+          stroke-width="8"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+        <path d="M30 84 H70"
+          stroke="#00F0A5"
+          stroke-width="6"
+          stroke-linecap="round"/>
+
+        <circle cx="50" cy="13" r="5" fill="#00F0A5"/>
+
+      </svg>
+
+    </div>
+
+    <div class="tag">ESTADÍSTICAS · ANÁLISIS · PICKS</div>
+
+    <h1>PICKS <span>DEPORTIVOS</span></h1>
 
     <p class="subtitle">
-      Tu espacio de análisis y pronósticos deportivos.
-      ¡Únete a nuestra comunidad!
+      Información, estadísticas y análisis para seguir
+      de cerca los principales eventos deportivos.
     </p>
 
-    <!-- PRIMER BOTÓN -->
+    <!-- BOTÓN PRINCIPAL -->
+
     <a
       class="cta"
       href="https://t.me/+-FnIONAvLmsyNTYx"
@@ -252,50 +400,84 @@
       rel="noopener noreferrer"
       onclick="if(typeof fbq === 'function') fbq('trackCustom', 'TelegramJoinClick');"
     >
-      ➤ UNIRME AL CANAL GRATIS
+      <span class="cta-arrow">➤</span>
+      UNIRME AL CANAL GRATIS
     </a>
 
     <p class="note">
-      Accede gratis a nuestra comunidad de Telegram.
+      Accede gratuitamente a nuestra comunidad de Telegram.
     </p>
 
     <!-- PRESENTACIÓN -->
+
     <section class="hero">
-      <h2>BIENVENIDO A MICKY PICKS</h2>
+
+      <h2>BIENVENIDO A NUESTRA COMUNIDAD</h2>
 
       <p>
-        Encuentra análisis deportivos, estadísticas y selecciones
-        para los principales eventos del día.
-        Forma parte de nuestra comunidad en Telegram.
+        Descubre una nueva forma de seguir el deporte.
+        Compartimos análisis de encuentros, estadísticas,
+        tendencias y selecciones deportivas para nuestra comunidad.
       </p>
+
     </section>
 
+    <!-- CATEGORÍAS -->
+
+    <div class="stats">
+
+      <div class="stat">
+        <div class="stat-icon">⚽</div>
+        <strong>FÚTBOL</strong>
+        <small>Análisis de partidos</small>
+      </div>
+
+      <div class="stat">
+        <div class="stat-icon">🏀</div>
+        <strong>BALONCESTO</strong>
+        <small>Estadísticas NBA</small>
+      </div>
+
+      <div class="stat">
+        <div class="stat-icon">🎾</div>
+        <strong>TENIS</strong>
+        <small>Análisis deportivo</small>
+      </div>
+
+    </div>
+
     <!-- BENEFICIOS -->
+
+    <h3 class="section-title">
+      ¿QUÉ ENCONTRARÁS <span>AQUÍ?</span>
+    </h3>
+
     <div class="benefits">
 
       <div class="benefit">
         <span class="check">✓</span>
-        Análisis de partidos y estadísticas
+        Análisis de encuentros y estadísticas.
       </div>
 
       <div class="benefit">
         <span class="check">✓</span>
-        Pronósticos de fútbol y otros deportes
+        Pronósticos de diferentes disciplinas deportivas.
       </div>
 
       <div class="benefit">
         <span class="check">✓</span>
-        Picks y recomendaciones deportivas
+        Selecciones y recomendaciones deportivas.
       </div>
 
       <div class="benefit">
         <span class="check">✓</span>
-        Comunidad y contenido en Telegram
+        Información y contenido actualizado en Telegram.
       </div>
 
     </div>
 
     <!-- SEGUNDO BOTÓN -->
+
     <a
       class="cta"
       href="https://t.me/+-FnIONAvLmsyNTYx"
@@ -303,21 +485,28 @@
       rel="noopener noreferrer"
       onclick="if(typeof fbq === 'function') fbq('trackCustom', 'TelegramJoinClick');"
     >
-      ➤ UNIRME AL CANAL GRATIS
+      <span class="cta-arrow">➤</span>
+      UNIRME AL CANAL GRATIS
     </a>
 
     <p class="note">
-      ¡Te esperamos en MICKY PICKS!
+      ¡Forma parte de nuestra comunidad deportiva!
     </p>
 
-    <!-- PIE DE PÁGINA -->
+    <!-- FOOTER -->
+
     <div class="footer">
-      MICKY PICKS © 2026<br>
-      Pronósticos deportivos y análisis estadístico.<br>
+
+      <strong>PICKS DEPORTIVOS © 2026</strong><br>
+
+      Análisis, estadísticas y pronósticos deportivos.<br>
+
       Las apuestas implican riesgos. Juega responsablemente.
+
     </div>
 
   </main>
 
 </body>
 </html>
+
